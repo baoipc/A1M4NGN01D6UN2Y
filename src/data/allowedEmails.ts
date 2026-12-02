@@ -16,6 +16,7 @@ export const ALLOWED_EMAILS: string[] = [
   '22520023@gm.uit.edu.vn',
   '22521431@gm.uit.edu.vn',
   '24520959@gm.uit.edu.vn',
+  '24521675@gm.uit.edu.vn',
   '24521706@gm.uit.edu.vn',
   '24522028@gm.uit.edu.vn',
   '24521829@gm.uit.edu.vn',
